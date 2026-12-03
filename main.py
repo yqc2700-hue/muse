@@ -1,6 +1,6 @@
 from pathlib import Path
 
-TEXT = "I told my bed 'just five more minutes' at 7 AM; we reached a settlement at 10:30."
+TEXT = "You skipped watering me for three days and I'm the dramatic one? I am literally wilting on camera, Brenda."
 
 out = Path("output") / "entry.txt"
 out.parent.mkdir(parents=True, exist_ok=True)
